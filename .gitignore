@@ -1,0 +1,38 @@
+# Build outputs
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+releases/
+
+# Binary artifacts
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# NuGet
+packages/
+*.nupkg
