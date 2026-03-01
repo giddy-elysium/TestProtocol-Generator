@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.31410.357
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFormatter", "WordFormatter.csproj", "{7B443880-E3A8-41B2-ACF3-038EB4FCA935}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordFormatter", "src\WordFormatter\WordFormatter.csproj", "{7B443880-E3A8-41B2-ACF3-038EB4FCA935}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
